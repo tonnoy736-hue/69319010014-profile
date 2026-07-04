@@ -1,3 +1,4 @@
+// i white i ouan
 <?php
 // ตั้งค่าโซนเวลาสำหรับประเทศไทยเพื่อให้แสดงเวลาทักทายถูกต้อง
 date_default_timezone_set('Asia/Bangkok');
